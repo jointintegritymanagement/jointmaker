@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Random Google Form Redirect</title>
+<script>
+  // Senarai link Google Form
+  const links = [
+    "https://forms.gle/sjEk8RXDDdtzNThN6",
+    "https://forms.gle/tZNfwSAfssLi8qx96",
+    "https://forms.gle/dKofWTgxm6pEPp938"
+  ];
+  // Pilih salah satu secara rawak
+  const randomLink = links[Math.floor(Math.random() * links.length)];
+  // Redirect terus
+  window.location.href = randomLink;
+</script>
+</head>
+<body>
+<p style="text-align:center; font-size:1.2em; margin-top:50px;">Redirecting to your form...</p>
+</body>
+</html>
